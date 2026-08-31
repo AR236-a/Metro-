@@ -1,0 +1,6 @@
+{
+  "name": "IRCTC Metro",
+  "description": "Official IRCTC Metro Transit Portal - Book QR tickets, route map, coach seat selection, live train tracking & smart card recharge for Delhi Metro (DMRC), Mumbai Metro (MMMOCL) and Chennai Metro (CMRL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
